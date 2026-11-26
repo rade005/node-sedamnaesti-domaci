@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>Admin stranica</title>
+</head>
+<body>
+     <h1>Admin stranica</h1>
+<p>Prijavljeni admin: <strong><%= adminName %></strong></p> | Uloga: <strong><%= role %></strong>
+
+<table border="1" cellpadding="6">
+    <tr>
+    <th>ID</th>
+    <th>Ime</th>
+    <th>Email</th>
+    <th>Role</th>
+</tr>
+    <% users.forEach(u => { %>
+    <tr>
+        <td><%= u.id %></td>
+        <td><%= u.name %></td>
+        <td><%= u.email %></td>
+        <td><%= u.role %></td>
+    </tr>
+    <% }) %>
+</table>
+
+<p>
+    <a href="/">Glavna stranica</a>
+    <a href="/dashboard">Dashboard</a>
+    <a href="/auth/logout">Logout</a>
+</p>
+
+
+</body>
+</html>
